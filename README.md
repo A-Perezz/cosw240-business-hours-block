@@ -47,8 +47,8 @@ cosw240-business-hours-block/
 ## Project Milestones
 
 - [ ] Write the project plan in README.md
-- [ ] Write necessary attributes and supports on block.json
-- [ ] Add all the important functions and components that will be needed in edit.js and save.js 
+- [ ] Added starter course code from week lesson to begin working code.
+- [ ] Add block functionality to starter files on the front-end.
 - [ ] After the basics are built, add more features or just fix any code that needs to be fixed.
 - [ ] Add and change css code where needed, and then preform final tests and debugging.
 ## Questions and Challenges
@@ -60,3 +60,38 @@ I will need to research more react js, and how javascript and php interact with 
 - [Resource name] https://wordpress.com/support/wordpress-editor/blocks/business-hours-block/
 - [Resource name] https://pixelize.com.br/en/guides/wordpress/custom-gutenberg-blocks 
 - [Resource name] https://developer.wordpress.org/block-editor/getting-started/tutorial/ 
+
+## Current Status
+Registration milestone complete.
+The final project feature is not implemented yet.
+
+## Installation
+1. Upload the project ZIP through Plugins > Add New > Upload Plugin.
+2. Install and activate the plugin.
+3. For a block: edit a Page, search for COSW240 Business Hours Block, and insert it.
+
+## Current File Structure
+cosw240-business-hours-block/
+├── .gitignore
+    tells git which files to ignore.
+├── cosw240-business-hours-block.php
+    This PHP file registers this block so that wordpress can recognize this as a valid block.
+├── block.json
+    This json file contains important metadata info.
+├── index.asset.php
+    This index file lets wordpress detect important dependencies for loading the editor script.
+├── index.js
+    index.js registers the block's functionality on the front end, including the editor and the blocks behavior.
+├── README.md
+    readme contains the relevant plugin data for developers.
+├── style.css
+    style.css contains visual styles for the block and the editor.
+
+## Testing
+- WordPress version tested:
+- Plugin activates without errors:
+- Block appears, inserts, and reopens 
+- Known issues: none
+
+## Next Milestone
+Add some basic functions to php and javascript files to implement basic features on the block.

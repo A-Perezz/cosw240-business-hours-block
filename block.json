@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "cosw240/cosw240-business-hours-block",
+  "version": "0.1.0",
+  "title": "COSW240 Business Hours Block",
+  "category": "widgets",
+  "icon": "admin-plugins",
+  "description": "A registration-only starter for a student project.",
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css"
+}
