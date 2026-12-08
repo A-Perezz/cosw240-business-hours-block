@@ -21,6 +21,7 @@ change the business hours as they need, or display no business hours. This resul
 
 ## How It Will Work
 
+
 ### For the User
 
 The user views the business hours table on the page. Where this block is located within the page can be anywhere on the page, and depends on admin or editor choices, but it tends to be located in the footer or header. A visitor cannot modify the block in any way, only view it on the front end, but admins and editors can. Usually, this block appears as an organized table on the front end of a site.
@@ -33,22 +34,21 @@ This block will require only php, javascript, css, and json files. PHP functions
 
 ```
 cosw240-business-hours-block/
+├── .gitignore
 ├── README.md
+├──block.json
 ├── cosw240-business-hours-block.php
-└── src/
-    ├──block.json
-    ├──index.js
-    ├──edit.js
-    ├──save.js
-    ├──editor.scss
-    ├──style.scss
+├──index.asset.php
+├──index.js
+├──save.js
+├──style.css
 ```
 
 ## Project Milestones
 
-- [ ] Write the project plan in README.md
-- [ ] Added starter course code from week lesson to begin working code.
-- [ ] Add block functionality to starter files on the front-end.
+- [x] Write the project plan in README.md
+- [x] Added starter course code from week lesson to begin working code.
+- [x] Add block functionality to starter files on the front-end.
 - [ ] After the basics are built, add more features or just fix any code that needs to be fixed.
 - [ ] Add and change css code where needed, and then preform final tests and debugging.
 ## Questions and Challenges
@@ -74,6 +74,7 @@ The final project feature is not implemented yet.
 cosw240-business-hours-block/
 ├── .gitignore
     tells git which files to ignore.
+    
 ├── cosw240-business-hours-block.php
     This PHP file registers this block so that wordpress can recognize this as a valid block.
 ├── block.json
@@ -95,3 +96,12 @@ cosw240-business-hours-block/
 
 ## Next Milestone
 Add some basic functions to php and javascript files to implement basic features on the block.
+
+## Alpha Status
+- Plugin installs and activates successfully.
+- Controls in the Editor function properly.
+- Data is dynamic and can be both modified and saved. 
+- Static Block output on frontend works well.
+- All important functions work perfectly.
+- All currently needed UI features are present.
+- No known bugs are present.

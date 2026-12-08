@@ -7,6 +7,20 @@
   "category": "widgets",
   "icon": "admin-plugins",
   "description": "A registration-only starter for a student project.",
+  "attributes": {
+		"hours": {
+			"type": "array",
+			"default": [
+				{ "day": "Monday", "isOpen": true, "openTime": "09:00", "closeTime": "17:00" },
+				{ "day": "Tuesday", "isOpen": true, "openTime": "09:00", "closeTime": "17:00" },
+				{ "day": "Wednesday", "isOpen": true, "openTime": "09:00", "closeTime": "17:00" },
+				{ "day": "Thursday", "isOpen": true, "openTime": "09:00", "closeTime": "17:00" },
+				{ "day": "Friday", "isOpen": true, "openTime": "09:00", "closeTime": "17:00" },
+				{ "day": "Saturday", "isOpen": false, "openTime": "09:00", "closeTime": "17:00" },
+				{ "day": "Sunday", "isOpen": false, "openTime": "09:00", "closeTime": "17:00" }
+			]
+		}
+	},
   "supports": {
     "html": false
   },
