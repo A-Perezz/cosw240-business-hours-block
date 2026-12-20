@@ -3,6 +3,7 @@
 	let el = wp.element.createElement;
 	let useBlockProps = wp.blockEditor.useBlockProps;
 	let ToggleControl = wp.components.ToggleControl; 
+	let TextControl = wp.components.TextControl;
 
 	function formatTime( time24 ) {
 		if ( ! time24 ) return '';
@@ -18,6 +19,7 @@
 		edit: function ( props ) {
 			let blockProps = useBlockProps();
 			let hours = props.attributes.hours;
+			let heading = props.attributes.heading;
 
 			function updateDay( index, field, value ) {
 				let updatedHours = hours.map( function ( item, i ) {
@@ -43,35 +45,53 @@
 							updateDay( index, 'isOpen', newVal );
 						},
 						__nextHasNoMarginBottom: true
-					} ),
+					} ), 
 					item.isOpen
 						? el(
 								'div',
 								{ className: 'bh-time-inputs' },
-								el( 'input', {
-									type: 'time',
-									value: item.openTime,
-									onChange: function ( e ) {
-										updateDay( index, 'openTime', e.target.value );
-									}
-								} ),
-								el( 'span', null, ' to ' ),
-								el( 'input', {
-									type: 'time',
-									value: item.closeTime,
-									onChange: function ( e ) {
-										updateDay( index, 'closeTime', e.target.value );
-									}
-								} )
+								el(
+									'div',
+									{ className: 'bh-time-field' },
+									el( 'label', { className: 'bh-time-label' }, 'Opening' ),
+									el( 'input', {
+										type: 'time',
+										value: item.openTime,
+										onChange: function ( e ) {
+											updateDay( index, 'openTime', e.target.value );
+										}
+									} )
+								),
+								el(
+									'div',
+									{ className: 'bh-time-field' },
+									el( 'label', { className: 'bh-time-label' }, 'Closing' ),
+									el( 'input', {
+										type: 'time',
+										value: item.closeTime,
+										onChange: function ( e ) {
+											updateDay( index, 'closeTime', e.target.value );
+										}
+									} )
+								)
 						  )
-						: el( 'span', { className: 'bh-closed-text' }, 'Closed.' )
+						: el( 'span', { className: 'bh-closed-text' }, 'Closed' )
 				);
 			} );
 
 			return el(
 				'div',
 				blockProps,
-				el( 'h4', { style: { marginTop: 0 } }, 'Business Hours' ),
+				el( TextControl, {
+				label: 'Title Inserter: ',
+				value: heading,
+				placeholder: 'Enter Your Title Header Here',
+				onChange: function ( newText ) {
+					props.setAttributes( { heading: newText } );
+				},
+				__nextHasNoMarginBottom: true
+				} ),
+				el( 'h4', { style: { marginTop: 0 } }, 'Business Hours Editor' ),
 				rows
 			);
 		},
@@ -79,6 +99,7 @@
 		save: function ( props ) {
 			let blockProps = useBlockProps.save(); 
 			let hours = props.attributes.hours;
+			// let heading = props.attributes.heading;
 
 			let tableRows = hours.map( function ( item ) {
 				return el(
@@ -98,6 +119,9 @@
 			return el(
 				'div',
 				blockProps,
+				props.attributes.heading
+				? el('h3', {className: 'bh-frontend-heading'}, props.attributes.heading)
+				: null,
 				el(
 					'table',
 					{ className: 'bh-frontend-table' },

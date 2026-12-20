@@ -1,5 +1,74 @@
 /* Minimal placeholder styling, not the finished project design. */
 .wp-block-cosw240-cosw240-business-hours-block {
-	border: 1px dashed #777;
+	border: 1px solid #000;
 	padding: 1rem;
 }
+
+.bh-frontend-heading {
+	text-align: center;
+	padding: 18px;
+	width: 100%;
+}
+
+h4 {
+	padding-top: 14px;
+	padding-left: 2px;
+}
+strong {
+	font-size: 18.5px;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+table > th, td, th {
+	border: 1px solid #000;
+	padding: 6px;
+	text-align: center;
+}
+
+th {
+	background-color: #bccfcf;
+} 
+
+.bh-editor-row {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+	padding: 10px 5px;
+	border: .75px solid #e0e0e0;
+}
+
+.bh-time-inputs {
+	display: flex;
+	justify-content: space-around;
+}
+
+.bh-day-label {
+	width: 100px;
+	flex-shrink: 0;
+	padding-left: 4px;
+}
+
+.bh-time-field  {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.bh-time-label {
+	font-size: 12px;
+	color: #000;
+	font-weight: 500;
+	margin-left: 9px;
+}
+
+.bh-time-field input[type="time"] {
+	padding:  8px;
+	border: 1px solid #949494;
+	border-radius: 2px;
+	background-color: #fff;
+	margin: 2px 6px;
+} 

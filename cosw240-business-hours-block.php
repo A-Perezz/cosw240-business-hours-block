@@ -2,7 +2,7 @@
 /**
  * Plugin Name: COSW240 Business Hours Block
  * Description: Registration-only scaffold for a COSW 240 web project. 
- * Version: 0.1.0
+ * Version: 1.0.0
  * Author: Anthony Perez
  * Requires at least: 6.3
  */
